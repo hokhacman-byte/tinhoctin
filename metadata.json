@@ -1,0 +1,8 @@
+{
+  "name": "Remix: Remix: LHP LMS - THPT Lê Hồng Phong_sk_duphong",
+  "description": "Hệ thống quản lý học tập trực tuyến của Trường THPT Lê Hồng Phong.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
